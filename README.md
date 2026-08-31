@@ -6,7 +6,7 @@ create a branch, make a change, open a PR, and merge it.
 ## What this repo is for
 
 - Practicing `git` and GitHub commands
-- Openning small, safe pull requests
+- Opening small, safe pull requests
 - Learning how code review works on GitHub
 
 ## Getting started
